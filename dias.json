@@ -1,0 +1,59 @@
+{
+  "dias": [
+    {
+      "date": "2027-01-01",
+      "rating": 5,
+      "spotify_url": "https://open.spotify.com/track/4u7EnebtmKWzUH433cf5Qv",
+      "bg_image": "/images/mar.jpg",
+      "note": "Exemplo. O ano começou devagar, com o pé na areia e o café requentado de ontem. Prometi pouca coisa desta vez: escrever aqui todo dia, nem que seja uma linha.",
+      "events": [
+        { "time": "06:10", "text": "Primeiro mergulho, água gelada" },
+        { "time": "13:00", "text": "Almoço de sobras na casa da tia" },
+        { "text": "Achei a chave que estava perdida desde novembro" }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "rating": 3,
+      "spotify_url": "https://open.spotify.com/track/3n3Ppam7vgaVa1iaRUc9Lp",
+      "bg_image": "",
+      "note": "Exemplo. Dia de estrada. Choveu na serra inteira.",
+      "events": [{ "time": "08:30", "text": "Saída, com duas paradas para café" }]
+    },
+    {
+      "date": "2027-01-03",
+      "rating": 4,
+      "spotify_url": "",
+      "bg_image": "/images/serra.jpg",
+      "note": "Exemplo. Domingo sem relógio.",
+      "events": [{ "text": "Terminei o livro" }]
+    },
+    {
+      "date": "2027-01-04",
+      "rating": 2,
+      "spotify_url": "https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b",
+      "bg_image": "",
+      "note": "",
+      "events": [
+        { "time": "09:00", "text": "Volta ao trabalho" },
+        { "time": "18:40", "text": "Ônibus lotado, desci dois pontos antes" }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "rating": 1,
+      "spotify_url": "",
+      "bg_image": "/images/serra.jpg",
+      "note": "Exemplo. Melhor virar a folha.",
+      "events": []
+    },
+    {
+      "date": "2027-01-20",
+      "rating": null,
+      "spotify_url": "",
+      "bg_image": "",
+      "note": "",
+      "events": [{ "time": "15:00", "text": "Exemplo de plano: dentista" }]
+    }
+  ]
+}
