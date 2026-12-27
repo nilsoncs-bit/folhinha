@@ -1,0 +1,31 @@
+name: Arrumar pastas
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/arrumar.yml']
+permissions:
+  contents: write
+jobs:
+  arrumar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p public/css public/js public/data public/images public/fonts supabase docs testes .claude/agents
+          git mv folhinha.test.js sincronia.test.js testes/
+          git mv app.js armazem.js caderno.js config.js conta.js datas.js folha.js nuvem.js sincronia.js validacao.js public/js/
+          git mv estilo.css public/css/
+          git mv dias.json public/data/
+          git mv grao.png icone.svg mar.jpg serra.jpg public/images/
+          git mv besley-latin-wght-italic.woff2 besley-latin-wght-normal.woff2 OFL.txt public/fonts/
+          git mv index.html public/
+          git mv esquema.sql supabase/
+          git mv visual.md docs/
+          git mv backend-enxuto.md frontend-unslop.md .claude/agents/
+          sed -i "s|^export const SUPABASE_URL.*|export const SUPABASE_URL = 'https://yqjlonodydfrmwtnlxnx.supabase.co';|" public/js/config.js
+          sed -i "s|^export const SUPABASE_CHAVE.*|export const SUPABASE_CHAVE = 'sb_publishable_sMpfAFpAyr_KDaiD4AlJJg_gCaA_Psq';|" public/js/config.js
+          git add public/js/config.js
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Organiza os arquivos em pastas"
+          git push
